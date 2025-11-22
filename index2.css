@@ -1,0 +1,36 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.main{
+    background-image: url(./pexels-david-besh-884788.jpg);
+    height: 100vh;
+    width: 100vw;
+}
+
+.bg-container{
+    text-align: center;
+    padding-top: 250px;
+}
+.image{
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid pink;
+}
+
+
+a{
+    text-decoration: none;
+    color: #bc5a5a;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.back{
+    height: 40px;
+    width: 100px;
+    border-radius: 20px;
+    background-color: rgb(209, 222, 150);
+    border: 0px;
+}
